@@ -1,3 +1,3 @@
 ## Hi there
 
-Machine Learning & AI Security!
+Machine Learning & Neuroscience!
